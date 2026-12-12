@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Get Involved | Beacon of Light Foundation NPC</title>
+
+    <meta name="description" content="Support Beacon of Light Foundation NPC through donations, volunteering, fundraising, material contributions and community partnerships in South Africa.">
+
+    <meta name="theme-color" content="#568642">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/bolt-logo.jpg" alt="Beacon of Light Foundation Logo" class="site-logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNavigation">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="programmes.html">Our Programmes</a>
+                <a href="projects.html">Projects</a>
+                <a href="partnerships.html">Partnerships</a>
+                <a href="get-involved.html" class="active">Get Involved</a>
+                <a href="contact.html" class="nav-contact">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+
+        <section class="hero-section involvement-hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-eyebrow">BE PART OF THE CHANGE</span>
+
+                <h1>
+                    Your Support.
+                    <span>Our Shared Mission.</span>
+                </h1>
+
+                <p>
+                    Every act of kindness, contribution and
+                    partnership can help create opportunities
+                    and strengthen communities.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#ways-to-help" class="btn btn-primary">
+                        Discover How to Help
+                    </a>
+
+                    <a href="#donate" class="btn btn-outline">
+                        Make a Donation
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro-section section-padding">
+
+            <div class="container intro-grid">
+
+                <div class="intro-content">
+
+                    <span class="section-label">GET INVOLVED WITH BOLT</span>
+
+                    <h2>
+                        Change Begins When
+                        <span>We Stand Together.</span>
+                    </h2>
+
+                    <p>
+                        Beacon of Light Foundation NPC believes
+                        that meaningful community development
+                        is a shared responsibility.
+                    </p>
+
+                    <p>
+                        Whether you are an individual, business,
+                        organisation, professional, donor or
+                        community member, there are different
+                        ways you can contribute towards
+                        improving people's lives.
+                    </p>
+
+                    <p>
+                        Your support can help us pursue
+                        initiatives focused on education,
+                        food security, skills development,
+                        clean water, family wellbeing and
+                        humanitarian assistance.
+                    </p>
+
+                    <p>
+                        Together, we can work towards
+                        communities where people have
+                        opportunities to live with dignity
+                        and build a better future.
+                    </p>
+
+                </div>
+
+                <div class="intro-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1000&q=85"
+                        alt="People working together to support their community"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WAYS TO GET INVOLVED -->
+
+        <section class="focus-section section-padding" id="ways-to-help">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">HOW YOU CAN CONTRIBUTE</span>
+
+                    <h2>There Are Many Ways to Make a Difference</h2>
+
+                    <p>
+                        Choose a way to support the Foundation
+                        that matches your resources, interests
+                        and ability to contribute.
+                    </p>
+
+                </div>
+
+
+                <div class="focus-grid">
+
+
+                    <!-- FINANCIAL DONATIONS -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85"
+                            alt="Financial contributions towards humanitarian initiatives"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">01 / FINANCIAL SUPPORT</span>
+
+                            <h3>Make a Financial Donation</h3>
+
+                            <p>
+                                Financial contributions can help
+                                support suitable community
+                                development projects and
+                                humanitarian initiatives.
+                            </p>
+
+                            <p>
+                                Every contribution, regardless
+                                of its size, can help us work
+                                towards addressing identified
+                                community needs.
+                            </p>
+
+                            <a href="#donate" class="text-link">
+                                Find Out How to Donate →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MATERIAL DONATIONS -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=85"
+                            alt="Food and essential material donations"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">02 / MATERIAL SUPPORT</span>
+
+                            <h3>Donate Essential Items</h3>
+
+                            <p>
+                                Support vulnerable individuals
+                                and families through contributions
+                                of essential goods and resources.
+                            </p>
+
+                            <p>
+                                Items of interest include food,
+                                school uniforms, stationery,
+                                blankets, clothing, household
+                                essentials and educational materials.
+                            </p>
+
+                            <a href="contact.html" class="text-link">
+                                Discuss a Material Donation →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- VOLUNTEERING -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=85"
+                            alt="Volunteers supporting community initiatives"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">03 / VOLUNTEERING</span>
+
+                            <h3>Become a Volunteer</h3>
+
+                            <p>
+                                Contribute your time, knowledge,
+                                experience and practical skills
+                                towards community development.
+                            </p>
+
+                            <p>
+                                Volunteers may assist with
+                                community activities, fundraising,
+                                administration, awareness campaigns
+                                and project support, depending
+                                on available opportunities.
+                            </p>
+
+                            <a href="contact.html" class="text-link">
+                                Express Your Interest →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- FUNDRAISING -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85"
+                            alt="Community fundraising and collective support"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">04 / FUNDRAISING</span>
+
+                            <h3>Start a Fundraising Initiative</h3>
+
+                            <p>
+                                Help raise resources for
+                                community development and
+                                humanitarian priorities.
+                            </p>
+
+                            <p>
+                                Individuals, businesses,
+                                community groups and organisations
+                                can explore fundraising activities
+                                and campaigns in support of
+                                the Foundation's objectives.
+                            </p>
+
+                            <a href="contact.html" class="text-link">
+                                Discuss Fundraising →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CORPORATE SUPPORT -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=85"
+                            alt="Corporate social investment and partnerships"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">05 / CORPORATE SUPPORT</span>
+
+                            <h3>Support Through Your Organisation</h3>
+
+                            <p>
+                                Businesses and institutions
+                                can contribute through corporate
+                                social investment, project
+                                sponsorship, equipment donations
+                                and employee volunteering.
+                            </p>
+
+                            <p>
+                                We welcome discussions with
+                                organisations interested in
+                                community development and
+                                social impact partnerships.
+                            </p>
+
+                            <a href="partnerships.html" class="text-link">
+                                Explore Corporate Partnerships →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROFESSIONAL SUPPORT -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85"
+                            alt="Professionals sharing skills and expertise"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">06 / PROFESSIONAL SUPPORT</span>
+
+                            <h3>Share Your Skills and Expertise</h3>
+
+                            <p>
+                                Professionals and specialists
+                                can contribute knowledge,
+                                mentorship, technical expertise
+                                and professional services.
+                            </p>
+
+                            <p>
+                                Areas of interest include
+                                education, training, healthcare,
+                                construction, administration,
+                                communications and project
+                                development.
+                            </p>
+
+                            <a href="contact.html" class="text-link">
+                                Offer Your Expertise →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DONATE SECTION -->
+
+        <section class="community-section section-padding" id="donate">
+
+            <div class="container community-grid">
+
+                <div class="community-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1000&q=85"
+                        alt="Supporting community development through donations"
+                    >
+
+                </div>
+
+                <div class="community-content">
+
+                    <span class="section-label">SUPPORT OUR FOUNDATION</span>
+
+                    <h2>
+                        Make a Donation.
+                        <span>Help Create Opportunities.</span>
+                    </h2>
+
+                    <p>
+                        Financial contributions help provide
+                        resources towards suitable community
+                        development and humanitarian initiatives.
+                    </p>
+
+                    <p>
+                        We welcome individual donations,
+                        corporate contributions, project
+                        sponsorship and support from
+                        philanthropic organisations.
+                    </p>
+
+                    <p>
+                        Donors who wish to contribute through
+                        Electronic Funds Transfer can contact
+                        the Foundation to obtain its verified
+                        banking details.
+                    </p>
+
+                    <p>
+                        Online donation facilities can also
+                        be made available through a secure
+                        payment provider once the Foundation's
+                        payment account has been established.
+                    </p>
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Request Donation Details
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DONATION TRANSPARENCY -->
+
+        <section class="purpose-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">DONOR CONFIDENCE</span>
+
+                    <h2>Responsible Giving and Accountability</h2>
+
+                    <p>
+                        We recognise the importance of
+                        responsible contributions and
+                        transparent engagement with donors.
+                    </p>
+
+                </div>
+
+                <div class="purpose-grid">
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">01</div>
+
+                        <h3>Verified Payment Details</h3>
+
+                        <p>
+                            Donors should obtain banking
+                            details directly from the
+                            Foundation and verify the
+                            account holder before transferring
+                            any money.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">02</div>
+
+                        <h3>Clear Donation References</h3>
+
+                        <p>
+                            Donors should use an appropriate
+                            payment reference to help identify
+                            and reconcile their contributions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">03</div>
+
+                        <h3>Responsible Resource Management</h3>
+
+                        <p>
+                            We aim to promote responsible
+                            management of contributions
+                            and appropriate accountability
+                            to stakeholders and communities.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VOLUNTEERING AND COMMUNITY PARTICIPATION -->
+
+        <section class="community-section section-padding">
+
+            <div class="container community-grid">
+
+                <div class="community-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=85"
+                        alt="Community members participating in humanitarian initiatives"
+                    >
+
+                </div>
+
+                <div class="community-content">
+
+                    <span class="section-label">BE PART OF OUR JOURNEY</span>
+
+                    <h2>
+                        Your Time and Talents
+                        <span>Can Make a Difference.</span>
+                    </h2>
+
+                    <p>
+                        You do not need to be a large organisation
+                        or a major donor to contribute towards
+                        meaningful change.
+                    </p>
+
+                    <p>
+                        Community members, students, professionals,
+                        entrepreneurs and other interested
+                        individuals can support suitable
+                        Foundation activities according to
+                        their abilities and available opportunities.
+                    </p>
+
+                    <p>
+                        We welcome people who believe in
+                        compassion, service, empowerment
+                        and building stronger communities.
+                    </p>
+
+                    <a href="contact.html" class="text-link">
+                        Contact Us About Volunteering →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMMUNITY LOCATION -->
+
+        <section class="statement-section">
+
+            <div class="container statement-content">
+
+                <span class="section-label">OUR COMMUNITY COMMITMENT</span>
+
+                <h2>
+                    Starting in Tshwane. Reaching for a Greater Impact.
+                </h2>
+
+                <p>
+                    Our journey begins in Tshwane, Gauteng,
+                    with a long-term vision of extending
+                    opportunities and community support
+                    across South Africa.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL CALL TO ACTION -->
+
+        <section class="cta-section">
+
+            <div class="container cta-content">
+
+                <span class="section-label">BE A BEACON OF LIGHT</span>
+
+                <h2>
+                    Together, We Can Bring Hope and Restore Dignity.
+                </h2>
+
+                <p>
+                    Join Beacon of Light Foundation NPC
+                    in working towards a future where
+                    communities are empowered and
+                    opportunities are within reach.
+                </p>
+
+                <div class="cta-buttons">
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Contact the Foundation
+                    </a>
+
+                    <a href="partnerships.html" class="btn btn-outline">
+                        Become a Partner
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html">
+                    <img
+                        src="assets/images/bolt-logo.jpg"
+                        alt="Beacon of Light Foundation Logo"
+                        class="footer-logo"
+                    >
+                </a>
+
+                <p>
+                    Bringing hope, restoring dignity and
+                    transforming lives through community
+                    development and humanitarian initiatives.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="programmes.html">Our Programmes</a>
+                <a href="projects.html">Projects</a>
+                <a href="partnerships.html">Partnerships</a>
+                <a href="get-involved.html">Get Involved</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>Beacon of Light Foundation NPC</p>
+                <p>Tshwane, Gauteng, South Africa</p>
+
+                <a href="contact.html">Get in Touch</a>
+
+            </div>
+
+
+            <div class="footer-message">
+
+                <h3>Our Commitment</h3>
+
+                <p>
+                    Building stronger communities through
+                    compassion, empowerment and opportunity.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container">
+
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Beacon of Light Foundation NPC.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
