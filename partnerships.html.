@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Partnerships | Beacon of Light Foundation NPC</title>
+
+    <meta name="description" content="Partner with Beacon of Light Foundation NPC to support education, food security, skills development, humanitarian assistance and sustainable community development in South Africa.">
+
+    <meta name="theme-color" content="#568642">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/bolt-logo.jpg" alt="Beacon of Light Foundation Logo" class="site-logo">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-navigation" id="mainNavigation">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="programmes.html">Our Programmes</a>
+                <a href="projects.html">Projects</a>
+                <a href="partnerships.html" class="active">Partnerships</a>
+                <a href="get-involved.html">Get Involved</a>
+                <a href="contact.html" class="nav-contact">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+
+        <section class="hero-section partnerships-hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-eyebrow">BUILDING MEANINGFUL PARTNERSHIPS</span>
+
+                <h1>
+                    Together We Can
+                    <span>Make a Difference.</span>
+                </h1>
+
+                <p>
+                    Connecting people, resources and organisations
+                    to create opportunities and strengthen
+                    communities across South Africa.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#partnership-opportunities" class="btn btn-primary">
+                        Explore Partnerships
+                    </a>
+
+                    <a href="contact.html" class="btn btn-outline">
+                        Contact Our Foundation
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro-section section-padding">
+
+            <div class="container intro-grid">
+
+                <div class="intro-content">
+
+                    <span class="section-label">WHY PARTNERSHIPS MATTER</span>
+
+                    <h2>
+                        Stronger Together.
+                        <span>Greater Community Impact.</span>
+                    </h2>
+
+                    <p>
+                        Beacon of Light Foundation NPC believes
+                        that sustainable community development
+                        requires collaboration between organisations,
+                        institutions, businesses, donors and
+                        communities.
+                    </p>
+
+                    <p>
+                        Many social and economic challenges
+                        require more than one organisation
+                        can address independently. Through
+                        strategic partnerships, resources,
+                        expertise and shared commitment can
+                        be brought together to support
+                        meaningful development initiatives.
+                    </p>
+
+                    <p>
+                        We welcome engagement with partners
+                        who share our commitment to improving
+                        lives, restoring dignity and creating
+                        opportunities for vulnerable communities.
+                    </p>
+
+                </div>
+
+                <div class="intro-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85"
+                        alt="Professional organisations collaborating"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARTNERSHIP OPPORTUNITIES -->
+
+        <section class="focus-section section-padding" id="partnership-opportunities">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">WHO CAN PARTNER WITH US</span>
+
+                    <h2>Partnership Opportunities</h2>
+
+                    <p>
+                        We welcome organisations and individuals
+                        with the resources, expertise and commitment
+                        to contribute towards community development.
+                    </p>
+
+                </div>
+
+
+                <div class="focus-grid">
+
+
+                    <!-- CORPORATE PARTNERS -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85"
+                            alt="Corporate business buildings"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 01</span>
+
+                            <h3>Corporate and Private Sector</h3>
+
+                            <p>
+                                We welcome businesses interested
+                                in contributing to social impact
+                                through corporate social investment,
+                                corporate social responsibility
+                                and community development initiatives.
+                            </p>
+
+                            <p>
+                                Potential areas of collaboration
+                                include financial support, employee
+                                volunteering, equipment donations,
+                                skills transfer and project sponsorship.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- GOVERNMENT -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85"
+                            alt="Institutional and government collaboration"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 02</span>
+
+                            <h3>Government Institutions</h3>
+
+                            <p>
+                                We seek opportunities to engage
+                                with relevant government departments,
+                                municipalities and public institutions
+                                on suitable community development
+                                initiatives.
+                            </p>
+
+                            <p>
+                                Potential collaboration includes
+                                community programmes, referrals,
+                                development support, capacity building
+                                and participation in relevant
+                                public initiatives.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- DONORS -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85"
+                            alt="Donations supporting humanitarian causes"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 03</span>
+
+                            <h3>Donors and Funding Institutions</h3>
+
+                            <p>
+                                We welcome engagement with
+                                local and international funders,
+                                philanthropic foundations and
+                                development agencies.
+                            </p>
+
+                            <p>
+                                Funding partnerships can support
+                                suitable project proposals,
+                                humanitarian initiatives,
+                                skills development and
+                                community empowerment programmes.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NGOs -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85"
+                            alt="Community and nonprofit organisations working together"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 04</span>
+
+                            <h3>NGOs and Community Organisations</h3>
+
+                            <p>
+                                We recognise the importance of
+                                working alongside organisations
+                                that have experience, knowledge
+                                and established relationships
+                                within communities.
+                            </p>
+
+                            <p>
+                                Potential collaboration includes
+                                joint initiatives, community
+                                mobilisation, referrals,
+                                shared resources and
+                                programme coordination.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TRAINING INSTITUTIONS -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=85"
+                            alt="Education and training institutions"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 05</span>
+
+                            <h3>Training and Educational Institutions</h3>
+
+                            <p>
+                                We seek opportunities to collaborate
+                                with accredited training providers,
+                                educational institutions and
+                                technical development organisations.
+                            </p>
+
+                            <p>
+                                Potential areas include vocational
+                                training, technical skills development,
+                                mentorship, educational support
+                                and youth empowerment.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- INTERNATIONAL -->
+
+                    <article class="focus-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?auto=format&fit=crop&w=800&q=85"
+                            alt="International development collaboration"
+                        >
+
+                        <div class="focus-card-content">
+
+                            <span class="section-label">PARTNER CATEGORY 06</span>
+
+                            <h3>International Development Partners</h3>
+
+                            <p>
+                                We welcome opportunities to engage
+                                with international foundations,
+                                charitable organisations,
+                                humanitarian institutions and
+                                global development agencies.
+                            </p>
+
+                            <p>
+                                Potential collaboration includes
+                                development funding, technical
+                                expertise, resource mobilisation,
+                                knowledge exchange and
+                                community development support.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WAYS TO COLLABORATE -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">WAYS TO WORK TOGETHER</span>
+
+                    <h2>How You Can Support Our Mission</h2>
+
+                    <p>
+                        Partnerships can take different forms
+                        depending on the needs of a project
+                        and the capacity of each organisation.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-grid">
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">01</div>
+
+                        <h3>Financial Support</h3>
+
+                        <p>
+                            Funding contributions and project
+                            sponsorship towards suitable
+                            community development and
+                            humanitarian initiatives.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">02</div>
+
+                        <h3>Material Donations</h3>
+
+                        <p>
+                            Contributions of food, school
+                            supplies, clothing, blankets,
+                            equipment and other essential
+                            resources based on identified needs.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">03</div>
+
+                        <h3>Technical Expertise</h3>
+
+                        <p>
+                            Professional services, technical
+                            guidance, specialist knowledge
+                            and practical support for
+                            suitable projects.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">04</div>
+
+                        <h3>Training and Skills Transfer</h3>
+
+                        <p>
+                            Training opportunities, mentorship,
+                            vocational education and knowledge
+                            sharing that strengthen people's
+                            capabilities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">05</div>
+
+                        <h3>Project Collaboration</h3>
+
+                        <p>
+                            Working together on identified
+                            community needs through joint
+                            initiatives and coordinated
+                            development activities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">06</div>
+
+                        <h3>Resource Mobilisation</h3>
+
+                        <p>
+                            Helping connect community
+                            initiatives with funding,
+                            suppliers, institutions and
+                            other relevant resources.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AREAS FOR PARTNERSHIP -->
+
+        <section class="community-section section-padding">
+
+            <div class="container community-grid">
+
+                <div class="community-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=85"
+                        alt="Community support and humanitarian development"
+                    >
+
+                </div>
+
+                <div class="community-content">
+
+                    <span class="section-label">OUR COLLABORATION PRIORITIES</span>
+
+                    <h2>
+                        Directing Resources
+                        <span>Where They Matter.</span>
+                    </h2>
+
+                    <p>
+                        We aim to build partnerships that
+                        contribute towards our programme
+                        priorities, including education,
+                        food security, water and sanitation,
+                        skills development, family wellbeing
+                        and humanitarian support.
+                    </p>
+
+                    <p>
+                        We are particularly interested in
+                        partnerships that can help develop
+                        practical solutions for vulnerable
+                        communities in Tshwane and, as our
+                        capacity grows, other parts of South Africa.
+                    </p>
+
+                    <p>
+                        Each proposed collaboration will
+                        be considered according to its
+                        objectives, community relevance,
+                        available resources and implementation
+                        requirements.
+                    </p>
+
+                    <a href="programmes.html" class="text-link">
+                        Explore Our Programme Areas →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNTABILITY -->
+
+        <section class="statement-section">
+
+            <div class="container statement-content">
+
+                <span class="section-label">TRANSPARENCY AND ACCOUNTABILITY</span>
+
+                <h2>
+                    Building Partnerships on Trust and Responsibility.
+                </h2>
+
+                <p>
+                    We recognise that responsible partnerships
+                    require clear objectives, appropriate
+                    documentation, transparent resource
+                    management and accountability to
+                    stakeholders and communities.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARTNERSHIP PROCESS -->
+
+        <section class="section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">START A CONVERSATION</span>
+
+                    <h2>How Partnership Engagement Works</h2>
+
+                    <p>
+                        We aim to make partnership engagement
+                        straightforward, professional and
+                        focused on shared objectives.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-grid">
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">01</div>
+
+                        <h3>Initial Engagement</h3>
+
+                        <p>
+                            Contact the Foundation to introduce
+                            your organisation and outline
+                            your interest in collaborating.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">02</div>
+
+                        <h3>Identify Common Objectives</h3>
+
+                        <p>
+                            Discuss areas of shared interest,
+                            community needs and possible
+                            partnership opportunities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card">
+
+                        <div class="purpose-icon">03</div>
+
+                        <h3>Develop a Proposal</h3>
+
+                        <p>
+                            Where appropriate, discuss a
+                            project concept, implementation
+                            requirements, resources and
+                            expected outcomes.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="cta-section">
+
+            <div class="container cta-content">
+
+                <span class="section-label">LET'S WORK TOGETHER</span>
+
+                <h2>
+                    Your Partnership Can Help Change Lives.
+                </h2>
+
+                <p>
+                    Whether you represent a company,
+                    government institution, foundation,
+                    NGO, donor organisation or training
+                    institution, we welcome an opportunity
+                    to explore meaningful collaboration.
+                </p>
+
+                <div class="cta-buttons">
+
+                    <a href="contact.html" class="btn btn-primary">
+                        Discuss a Partnership
+                    </a>
+
+                    <a href="get-involved.html" class="btn btn-outline">
+                        Other Ways to Support
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html">
+                    <img
+                        src="assets/images/bolt-logo.jpg"
+                        alt="Beacon of Light Foundation Logo"
+                        class="footer-logo"
+                    >
+                </a>
+
+                <p>
+                    Bringing hope, restoring dignity and
+                    transforming lives through community
+                    development and humanitarian initiatives.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="programmes.html">Our Programmes</a>
+                <a href="projects.html">Projects</a>
+                <a href="partnerships.html">Partnerships</a>
+                <a href="get-involved.html">Get Involved</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>Beacon of Light Foundation NPC</p>
+                <p>Tshwane, Gauteng, South Africa</p>
+
+                <a href="contact.html">Get in Touch</a>
+
+            </div>
+
+
+            <div class="footer-message">
+
+                <h3>Our Commitment</h3>
+
+                <p>
+                    Building stronger communities through
+                    compassion, empowerment and opportunity.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container">
+
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    Beacon of Light Foundation NPC.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
